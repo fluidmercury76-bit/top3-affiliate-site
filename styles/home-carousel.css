@@ -7,7 +7,7 @@
 .hero-carousel-link{display:block;height:100%;position:relative}
 .hero-carousel-link>img{height:100%;object-fit:cover}
 .hero-carousel-link:focus-visible{outline-offset:-5px}
-.hero-carousel .photo-caption{display:flex;align-items:center;gap:10px;color:var(--green);bottom:12px;padding:4px 32px 4px 12px;background:#fffef380;border-radius:4px;backdrop-filter:blur(1px);-webkit-backdrop-filter:blur(1px)}
+.hero-carousel .photo-caption{display:flex;align-items:center;gap:10px;color:var(--green);bottom:12px;padding:4px 32px 4px 12px;background:#fffef399;border-radius:4px;backdrop-filter:blur(1px);-webkit-backdrop-filter:blur(1px)}
 .hero-carousel .photo-caption .caption-category{flex:none;font-size:11px;line-height:1.2;letter-spacing:.7px;margin:0}
 .hero-carousel .photo-caption strong{display:block;min-width:0;font-size:17px;line-height:1.2}
 .hero-carousel .photo-caption .caption-arrow{position:absolute;right:12px;top:50%;transform:translateY(-50%);font-size:18px;line-height:1}
