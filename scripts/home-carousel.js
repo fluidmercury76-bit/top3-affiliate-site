@@ -8,7 +8,7 @@
   const dots = [...controls.querySelectorAll('.hero-carousel-dot')];
   const toggle = controls.querySelector('.hero-carousel-toggle');
   const motion = matchMedia('(prefers-reduced-motion: reduce)');
-  const interval = 20000;
+  const interval = 5000;
   let current = 0;
   let paused = motion.matches;
   let hovered = false;
