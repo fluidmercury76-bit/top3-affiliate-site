@@ -1,0 +1,25 @@
+/* Homepage category feature. The rest of the site keeps its existing layout. */
+.hero-carousel{min-width:0}
+.hero-carousel-viewport{position:absolute;inset:0;overflow:hidden}
+.hero-carousel-track{display:flex;height:100%;transition:transform .7s cubic-bezier(.22,.61,.36,1)}
+.hero-carousel-track.is-resetting{transition:none}
+.hero-carousel-slide{position:relative;flex:0 0 100%;min-width:0;height:100%}
+.hero-carousel-link{display:block;height:100%;position:relative}
+.hero-carousel-link>img{height:100%;object-fit:cover}
+.hero-carousel-link:focus-visible{outline-offset:-5px}
+.hero-carousel .photo-caption{display:block;color:var(--green)}
+.hero-carousel .photo-caption .caption-category{font-size:11px;line-height:1.5;letter-spacing:1.3px;margin-bottom:4px}
+.hero-carousel .photo-caption .caption-arrow{position:absolute;right:20px;top:50%;transform:translateY(-50%);font-size:24px;line-height:1}
+.hero-carousel-controls{position:absolute;top:16px;left:16px;z-index:2;display:flex;align-items:center;padding:3px 5px;background:#fffef3f2;border-radius:7px;box-shadow:0 2px 8px #062f2810}
+.hero-carousel-controls[hidden]{display:none}
+.hero-carousel-dots{display:flex}
+.hero-carousel-controls button{display:grid;place-items:center;width:32px;height:40px;border:0;border-radius:4px;padding:0;background:transparent;color:var(--green)}
+.hero-carousel-controls button:hover{background:#073f3510}
+.hero-carousel-controls button:focus-visible{outline-offset:-2px}
+.hero-carousel-dot::before{content:"";width:8px;height:8px;border-radius:8px;background:#647b70;transition:width .2s,background .2s}
+.hero-carousel-dot[aria-pressed="true"]::before{width:18px;background:var(--green)}
+.hero-carousel-controls .hero-carousel-toggle{width:40px;margin-right:4px;border-right:1px solid #073f3526;border-radius:4px 0 0 4px}
+.hero-carousel-toggle svg{width:17px;height:17px;fill:currentColor}
+.hero-carousel-toggle [hidden]{display:none}
+@media(max-width:600px){.hero-carousel-controls{top:12px;left:12px}.hero-carousel .photo-caption{padding:14px 42px 14px 16px}.hero-carousel .photo-caption strong{font-size:19px;line-height:1.3;display:block}}
+@media(prefers-reduced-motion:reduce){.hero-carousel-track,.hero-carousel-dot::before{transition:none}}
