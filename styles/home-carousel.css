@@ -7,13 +7,13 @@
 .hero-carousel-link{display:block;height:100%;position:relative}
 .hero-carousel-link>img{height:100%;object-fit:cover}
 .hero-carousel-link:focus-visible{outline-offset:-5px}
-.hero-carousel .photo-caption{display:block;color:var(--green);bottom:16px;padding:6px 38px 6px 14px;background:#fffef39e;border-radius:5px;backdrop-filter:blur(2px);-webkit-backdrop-filter:blur(2px)}
-.hero-carousel .photo-caption .caption-category{font-size:11px;line-height:1.2;letter-spacing:1.3px;margin-bottom:1px}
-.hero-carousel .photo-caption strong{display:block;font-size:18px;line-height:1.25}
-.hero-carousel .photo-caption .caption-arrow{position:absolute;right:14px;top:50%;transform:translateY(-50%);font-size:20px;line-height:1}
+.hero-carousel .photo-caption{display:flex;align-items:center;gap:10px;color:var(--green);bottom:12px;padding:4px 32px 4px 12px;background:#fffef380;border-radius:4px;backdrop-filter:blur(1px);-webkit-backdrop-filter:blur(1px)}
+.hero-carousel .photo-caption .caption-category{flex:none;font-size:11px;line-height:1.2;letter-spacing:.7px;margin:0}
+.hero-carousel .photo-caption strong{display:block;min-width:0;font-size:17px;line-height:1.2}
+.hero-carousel .photo-caption .caption-arrow{position:absolute;right:12px;top:50%;transform:translateY(-50%);font-size:18px;line-height:1}
 .hero-carousel-controls{position:absolute;top:10px;left:16px;z-index:2;isolation:isolate;display:flex;align-items:center;padding:0 4px;border-radius:999px}
 /* Keep the visible strip thin, with a larger transparent area for easy tapping. */
-.hero-carousel-controls::before{content:"";position:absolute;z-index:-1;pointer-events:none;top:50%;left:0;right:0;height:20px;transform:translateY(-50%);background:#fffef39e;border:1px solid #ffffff66;border-radius:999px;backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px)}
+.hero-carousel-controls::before{content:"";position:absolute;z-index:-1;pointer-events:none;box-sizing:border-box;top:50%;left:0;right:0;height:16px;transform:translateY(-50%);background:#fffef380;border:1px solid #ffffff4d;border-radius:999px;backdrop-filter:blur(1px);-webkit-backdrop-filter:blur(1px)}
 .hero-carousel-controls[hidden]{display:none}
 .hero-carousel-dots{display:flex}
 .hero-carousel-controls button{display:grid;place-items:center;width:28px;height:32px;border:0;border-radius:50%;padding:0;background:transparent;color:var(--green);transition:background .2s}
@@ -25,6 +25,6 @@
 .hero-carousel-toggle::after{content:"";position:absolute;right:-2px;top:50%;height:9px;width:1px;background:#073f351a;transform:translateY(-50%)}
 .hero-carousel-toggle svg{width:12px;height:12px;fill:none;stroke:currentColor;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
 .hero-carousel-toggle [hidden]{display:none}
-@media(max-width:600px){.hero-carousel-controls{top:6px;left:12px}.hero-carousel .photo-caption{bottom:12px;left:12px;right:12px;padding:6px 32px 6px 12px}.hero-carousel .photo-caption strong{font-size:17px;line-height:1.25}}
+@media(max-width:600px){.hero-carousel-controls{top:6px;left:12px}.hero-carousel .photo-caption{display:block;bottom:10px;left:12px;right:12px;padding:3px 30px 3px 10px}.hero-carousel .photo-caption .caption-category{font-size:10px;line-height:1.1}.hero-carousel .photo-caption strong{font-size:16px;line-height:1.18}}
 @media(pointer:coarse){.hero-carousel-controls button{width:32px;height:40px}.hero-carousel-controls .hero-carousel-toggle{width:36px}}
 @media(prefers-reduced-motion:reduce){.hero-carousel-track,.hero-carousel-dot::before{transition:none}}
