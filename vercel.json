@@ -479,6 +479,24 @@
   ],
   "headers": [
     {
+      "source": "/indexnow.txt",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
+    },
+    {
+      "source": "/a7f3c9d82b6e4f1a9c5d7e3b8f2a6c41.txt",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
+    },
+    {
       "source": "/styles/(.*)",
       "headers": [
         {
