@@ -14,6 +14,8 @@
     const link=event.target.closest('a[rel~="sponsored"]'); if(!link) return;
     const data={event:'affiliate_click', page:location.pathname, retailer:new URL(link.href).hostname, product:link.closest('.card')?.querySelector('h3')?.textContent || ''};
     window.dispatchEvent(new CustomEvent('top3choices:affiliate-click',{detail:data}));
-    // Connect a consent-aware analytics provider to this event at launch.
+    if (typeof window.va === 'function' && !event.defaultPrevented) {
+      window.va('event', {name:data.event, data:{product:link.closest('.card')?.id || 'unknown', retailer:data.retailer, placement:location.pathname.startsWith('/details/') ? 'detail' : 'guide'}});
+    }
   });
 })();

@@ -28,3 +28,13 @@
   .top-picks>.amazon-card>.source-note{margin-top:0}
  }
 }
+
+/* Direct routes from the homepage */
+.shortcuts>div{display:flex;gap:0 16px;flex-wrap:wrap;margin-top:12px}
+.shortcuts>div a,.guide-index a,.guide-index summary{display:flex;align-items:center;min-height:44px;font-size:15px;color:var(--green);text-decoration:underline;text-underline-offset:4px}
+.guide-index{border-top:1px solid var(--line);margin:6px 0 0;padding:0}
+.guide-index summary{cursor:pointer;font-weight:700;justify-content:space-between;text-decoration:none}
+.guide-index summary::after{content:'+';font-size:22px}
+.guide-index[open] summary::after{content:'−'}
+.guide-index nav{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(145px,100%),1fr));column-gap:12px}
+.home-hero:has(.guide-index[open]) .hero-photo{align-self:start;width:100%}
